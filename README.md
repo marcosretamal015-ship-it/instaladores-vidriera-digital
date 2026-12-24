@@ -8,7 +8,7 @@
 
 El programa se actualiza solo. Necesita internet y un número de serie para funcionar.
 
-**[Descargar Vendedor para Android](https://github.com/marcosretamal015-ship-it/instaladores-vidriera-digital/raw/main/android/Vendedor.apk)** (Android 7 o más nuevo)
+**[Descargar Vendedor para Android](https://github.com/marcosretamal015-ship-it/instaladores-vidriera-digital/raw/main/android/Vendedor.apk)** (Android 5 o más nuevo)
 
 1. Abrí el archivo que se descargó y tocá **Instalar**.
 2. Si el celular pide permiso para instalar de origen desconocido, aceptalo.
